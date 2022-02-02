@@ -1,2 +1,3 @@
+Platform: Android 
 
-Weather Wizard is a android app that allows a user to search for the weather forecast of a chosen place.
+Weather Wizard is an app that allows a user to search for and see the weather forecast displayed for a chosen place.
