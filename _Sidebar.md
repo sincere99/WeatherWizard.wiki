@@ -4,7 +4,7 @@
    * Personas
        * [Dog Owner](https://github.com/sincere99/WeatherWizard/wiki/Jessica-Odom)
        * [Business Owner](https://github.com/sincere99/WeatherWizard/wiki/Marc-Leland)
-   * [User Stories]()
+   * [User Stories](https://github.com/sincere99/WeatherWizard/wiki/User-Stories)
    * [Design](https://github.com/sincere99/WeatherWizard/wiki/Design)
    * [Requirements](https://github.com/sincere99/WeatherWizard/wiki/Requirements)
    * [Architecture](https://github.com/sincere99/WeatherWizard/wiki/Architecture)
